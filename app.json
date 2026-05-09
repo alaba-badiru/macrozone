@@ -39,6 +39,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "91106dcc-802f-42bc-acf0-07ad0489710c"
+      }
+    },
+    "owner": "alaba_arts"
   }
 }
